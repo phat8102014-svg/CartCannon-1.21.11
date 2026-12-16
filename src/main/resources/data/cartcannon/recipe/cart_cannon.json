@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["IFI", "IMI", "   "],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "F": "minecraft:flint_and_steel",
+    "M": "minecraft:minecart"
+  },
+  "result": { "id": "cartcannon:cart_cannon", "count": 1 }
+}

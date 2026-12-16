@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "cartcannon",
+  "version": "${version}",
+  "name": "Cart Cannon",
+  "description": "Xe mo gan dai bac. Ngoi len va bam chuot phai bang can cau ca rot de ban.",
+  "authors": ["Tphat"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.tphat.cartcannon.CartCannonMod"],
+    "client": ["com.tphat.cartcannon.client.CartCannonClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

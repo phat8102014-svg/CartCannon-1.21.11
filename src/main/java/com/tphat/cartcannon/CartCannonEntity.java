@@ -25,7 +25,7 @@ public class CartCannonEntity extends MinecartEntity {
     }
 
     @Override
-    protected Item getDropItem() {
+    protected Item asItem() {
         return CartCannonMod.CART_CANNON_ITEM;
     }
 
